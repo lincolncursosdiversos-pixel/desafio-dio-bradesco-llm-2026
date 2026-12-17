@@ -1,6 +1,6 @@
 # Desafio LLM - DIO + Bradesco 2026
 
-# Detecção de fraude em base desbalanceada com `LogisticRegression` e `RandomForestClassifier`
+## Detecção de fraude em base desbalanceada com `LogisticRegression` e `RandomForestClassifier`
 
 Documentação técnica pronta para repositório cobrindo leitura direta de CSV com `pandas`, ponderação apenas no treino, comparação entre `LogisticRegression` e `RandomForestClassifier` sem `SMOTE`, `CalibratedClassifierCV`, `Pipeline` ou `shap`, classificação direta com `predict` e geração das curvas ROC e Precisão × Revocação com `seaborn`.
 
