@@ -1,9 +1,5 @@
 # Desafio LLM - DIO + Bradesco 2026
 
-## Detecção de fraude em base desbalanceada com `LogisticRegression` e `RandomForestClassifier`
-
-Documentação técnica pronta para repositório cobrindo leitura direta de CSV com `pandas`, ponderação apenas no treino, comparação entre `LogisticRegression` e `RandomForestClassifier` sem `SMOTE`, `CalibratedClassifierCV`, `Pipeline` ou `shap`, classificação direta com `predict` e geração das curvas ROC e Precisão × Revocação com `seaborn`.
-
 ## 1. O problema e por que o desbalanceamento muda a forma de avaliar
 
 Quando a classe de fraude (`Class == 1`) representa uma fração pequena das transações, um modelo que sempre prevê classe legítima (`0`) alcança acurácia elevada sem detectar nenhuma fraude.
